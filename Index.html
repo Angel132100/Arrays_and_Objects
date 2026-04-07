@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arrays, Methods & Objects — Guided Notes</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link href="styles.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- LEFT PANEL -->
+<!-- ═══════════════════════════════════════ -->
+<div class="notes-panel">
+  <h1>Arrays, Methods & Objects</h1>
+  <p class="subtitle">Guided Notes · Working Version</p>
+
+  <div class="section">
+    <span class="section-badge warmup">⚡ Warm-Up</span>
+    <h2>Loops</h2>
+    <div class="code-block">
+      // for loop 1–5
+      for (let i = 1; i <= 5; i++) {
+      console.log(i);
+      }
+
+      // for...of
+      const fruits = ['apple', 'banana', 'cherry'];
+      for (const fruit of fruits) {
+      console.log(fruit);
+      }
+    </div>
+  </div>
+
+  <div class="section">
+    <span class="section-badge core">📘 Arrays</span>
+    <h2>Basics</h2>
+    <div class="code-block">
+      const colors = ['red', 'blue', 'green'];
+      console.log(colors[0]);
+      console.log(colors.length);
+    </div>
+  </div>
+
+  <div class="section">
+    <span class="section-badge core">📘 Mutating</span>
+    <h2>push / pop / shift</h2>
+    <div class="code-block">
+      const nums = [10, 20, 30];
+      nums.push(40);
+      const removed = nums.pop();
+      const first = nums.shift();
+    </div>
+  </div>
+
+  <div class="section">
+    <span class="section-badge core">📘 Methods</span>
+    <h2>forEach / map / filter</h2>
+    <div class="code-block">
+      scores.forEach(score => console.log(score));
+      const boosted = scores.map(s => s + 5);
+      const passing = scores.filter(s => s >= 80);
+    </div>
+  </div>
+
+  <div class="section">
+    <span class="section-badge adv">🔷 Objects</span>
+    <h2>Basics</h2>
+    <div class="code-block">
+      const student = {
+      name: 'Jordan',
+      grade: 90,
+      isEnrolled: true
+      };
+
+      student.school = 'West-view High';
+    </div>
+  </div>
+
+  <div class="section">
+    <span class="section-badge dom">🌐 DOM</span>
+    <h2>Render Cards</h2>
+    <div class="code-block">
+      students.forEach(s => {
+      const card = document.createElement('div');
+      card.className = 'card';
+      });
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- RIGHT PANEL -->
+<!-- ═══════════════════════════════════════ -->
+<div class="output-panel">
+
+  <div class="output-header">
+    <span class="output-dot"></span> Live Output
+  </div>
+
+  <div id="output">
+    <div class="label">// Console output will appear here</div>
+
+    <div class="render-zone">
+      <h4>🌐 Student Cards</h4>
+      <div id="card-list"></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Script -->
+<script src="script.js"></script>
+
+</body>
+</html>
